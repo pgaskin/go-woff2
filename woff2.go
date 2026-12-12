@@ -187,7 +187,7 @@ func (x *instance) copy(b []byte) (uint32, error) {
 }
 
 func (x *instance) alloc(n int) (uint32, error) {
-	if n >= math.MaxUint32 {
+	if uint64(n) >= math.MaxUint32 {
 		return 0, errors.New("input too large")
 	}
 	p := x.m.Xmalloc(int32(n))
