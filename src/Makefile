@@ -66,6 +66,7 @@ WOFF2_FLAGS := \
 	-DFONT_COMPRESSION_DEBUG
 
 BROTLI_FLAGS := \
+	-Ibrotli/c \
 	-Ibrotli/c/include
 
 WRAPPER_FLAGS := \
@@ -95,11 +96,11 @@ BROTLI_SRCS := \
 	common/shared_dictionary.c \
 	common/transform.c \
 	dec/bit_reader.c \
+	dec/dec_static_init.c \
 	dec/decode.c \
 	dec/huffman.c \
 	dec/prefix.c \
 	dec/state.c \
-	dec/static_init.c \
 	enc/backward_references.c \
 	enc/backward_references_hq.c \
 	enc/bit_cost.c \
@@ -111,6 +112,7 @@ BROTLI_SRCS := \
 	enc/compress_fragment.c \
 	enc/compress_fragment_two_pass.c \
 	enc/dictionary_hash.c \
+	enc/enc_static_init.c \
 	enc/encode.c \
 	enc/encoder_dict.c \
 	enc/entropy_encode.c \
@@ -121,7 +123,6 @@ BROTLI_SRCS := \
 	enc/metablock.c \
 	enc/static_dict.c \
 	enc/static_dict_lut.c \
-	enc/static_init.c \
 	enc/utf8_util.c
 
 WRAPPER_SRCS := \

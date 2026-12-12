@@ -14,8 +14,8 @@ import (
 )
 
 func main() {
-	mustFetch("google/woff2", "7b67e12355fe7da148db5c19d4261f0a498a9537", "woff2")
-	mustFetch("google/brotli", "d89c4b1c52e25ddafe047bc78bbee5c1e24b1809", "brotli")
+	mustFetch("google/woff2", "4edca8e204ce91eb79a0d4064a3801c075bb971e", "woff2")
+	mustFetch("google/brotli", "717514a67b3f8abf53365d4471a102a60fff8ef5", "brotli")
 }
 
 func mustFetch(repo, commit, dest string) {
